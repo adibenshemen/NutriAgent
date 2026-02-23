@@ -1,0 +1,27 @@
+# Environment variables — never commit real keys
+.env
+.env.local
+
+# Dependencies
+node_modules/
+
+# Database
+backend/data/
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Video files
+*.mp4
+*.mov
+
+# Claude Code internal instructions
+CLAUDE.md
